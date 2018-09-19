@@ -5,7 +5,7 @@ Abstract:
 
 
 1.Goal of the Project.
- Our software is supposed to detect all the moving things and distinguish the cars from the others so that we can capture all the cars driving through. 
+      Our software is supposed to detect all the moving things and distinguish the cars from the others so that we can capture all the cars driving through. 
 
 2.The steps we did.
 First thing is preparation of the hardware. We download the operating system named Raspbian, which is the official operating system for Raspberry Pi. Then, we enabled the SSH function of the Raspberry PI, so we could connect our computer to the Raspberry Pi through a USB cable. After we build connection with Raspberry Pi, we physically attach the camera on the Raspberry Pi and film a 60-sec video.
@@ -13,5 +13,4 @@ First thing is preparation of the hardware. We download the operating system nam
 3.The result.
 
 4.How can we make it better.
-The result we get matches our expectations but there are still things that we could improve. During this project,
-
+The result we get matches our expectations but there are still things that we could improve.
