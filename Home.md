@@ -5,7 +5,7 @@ Zimo Wang
 
 Abstract
 
-	With growing number of cars, counting the number of cars seems to be important for traffic control. To count the number of all the cars, openCV is a good choice. In this lab, we are trying to capture the motion of cars and count the number in a 60-second video. The device that we used is a Raspberry Pi Zero W with a Raspberry Pi camera. 
+With growing number of cars, counting the number of cars seems to be important for traffic control. To count the number of all the cars, openCV is a good choice. In this lab, we are trying to capture the motion of cars and count the number in a 60-second video. The device that we used is a Raspberry Pi Zero W with a Raspberry Pi camera. 
 
 1. Goal of the Project.
 
